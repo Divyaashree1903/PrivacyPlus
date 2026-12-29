@@ -1,4 +1,4 @@
-# Tomorrow's project demonstration
+# Project demonstration
 
 1. Install MobileShield.apk on an Android 10+ phone and launch it.
 2. Tap **Run full device scan** and explain the assessed security score, warning count and unknown count.
