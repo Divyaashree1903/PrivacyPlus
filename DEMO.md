@@ -11,7 +11,7 @@
 9. Enable periodic audits in Settings. Explain that Android controls when jobs run.
 10. Explain the honest limitations, local storage and no root escalation. A normal Android app cannot monitor all other apps' real-time camera/mic use or traffic directly.
 
-## Viva answers
+## Common Questions
 - Why no backend? Reduced privacy exposure, storage and deployment complexity. Input for the optional threat lookup is sent only after consent.
 - Why native Java? Supports standard Android APIs with minimal runtime dependencies; small package and shorter build time.
 - Is a high-risk app malware? No. The review priority identifies indicators that need context; it is not a malware verdict.
